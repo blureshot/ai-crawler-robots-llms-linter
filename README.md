@@ -65,6 +65,16 @@ console.log(l.title, l.sections, l.issues);
 
 robots.txt is a request to well-behaved crawlers, not access control.
 
+## Docker
+
+Public image (`node:20-alpine`, runs as a non-root user):
+
+```
+docker run --rm -i ghcr.io/blureshot/ai-crawler-robots-llms-linter robots - --path /docs/ < robots.txt
+docker run --rm -i ghcr.io/blureshot/ai-crawler-robots-llms-linter llms - < llms.txt
+docker run --rm ghcr.io/blureshot/ai-crawler-robots-llms-linter robots /app/examples/robots.txt
+```
+
 ## Tests
 
 ```sh
