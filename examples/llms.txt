@@ -1,0 +1,18 @@
+# Example Project
+
+> Example Project is a small open source library for parsing invoices. This file lists the pages that explain how to install and use it.
+
+The library has no runtime dependencies.
+
+## Docs
+
+- [Quick start](https://example.com/docs/quick-start/): install and parse a first file
+- [API reference](https://example.com/docs/api/): every public function
+
+## Examples
+
+- [Batch parsing](https://example.com/examples/batch/)
+
+## Optional
+
+- [Changelog](https://example.com/changelog/)

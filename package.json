@@ -1,0 +1,11 @@
+{
+  "name": "ai-crawler-robots-llms-linter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline robots.txt checker for AI crawlers (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, CCBot) following RFC 9309, and an llms.txt structure linter. Browser page and Node CLI, no dependencies.",
+  "license": "MIT",
+  "bin": { "ai-lint": "bin/ai-lint.js" },
+  "main": "src/lint.js",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/*.test.js" }
+}
