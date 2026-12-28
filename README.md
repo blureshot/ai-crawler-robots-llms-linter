@@ -1,5 +1,9 @@
 # ai-crawler-robots-llms-linter
 
+[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/blureshot/ai-crawler-robots-llms-linter)
+
+Homebrew (macOS, Linux): `brew install blureshot/tap/ai-crawler-robots-llms-linter`
+
 Offline checks for two files that decide how AI tools see a website:
 
 - **robots.txt for AI crawlers.** For GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended and CCBot it shows which group applies, whether each path you give is allowed or blocked, and which line decided it. Matching follows RFC 9309: case-insensitive product tokens, fallback to `*`, longest match wins, Allow wins a tie, `*` and `$` wildcards.
